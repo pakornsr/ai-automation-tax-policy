@@ -20,6 +20,7 @@ Design rules:
 """
 
 import json
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -190,9 +191,9 @@ def build_fig1(data: dict) -> None:
 
     cats = [
         ("Individual income", "$2.66T", 50.7, 50.5, NAVY),
-        ("Payroll (FICA & UI)", "$1.75T", 33.4, 33.5, TEAL),
+        ("Payroll (FICA &amp; UI)", "$1.75T", 33.4, 33.5, TEAL),
         ("Corporate income", "$452B", 8.6, 7.2, BRICK),
-        ("Customs, excise & other", "$378B", 7.3, 8.8, GRAY),
+        ("Customs, excise &amp; other", "$378B", 7.3, 8.8, GRAY),
     ]
     row_h = rh / len(cats)
     for idx, (lbl, amt, v25, v26, col) in enumerate(cats):
@@ -687,7 +688,7 @@ def build_fig5(data: dict) -> None:
 
     erc_rows = [
         ("Initial JCT score", 85.0, NAVY, "$85B"),
-        ("Actual outlays", 230.0, BRICK, ">$230B (2.7×)"),
+        ("Actual outlays", 230.0, BRICK, "&gt;$230B (2.7×)"),
     ]
     for idx, (lbl, val, col, tag) in enumerate(erc_rows):
         cy = ax2_y + (idx + 0.5) * (ax2_h / 2.0)
@@ -755,7 +756,27 @@ def main() -> None:
     build_fig3(data)
     build_fig4(data)
     build_fig5(data)
-    print("Generated 5 journal-style SVG figures in", FIG_DIR)
+
+    # Enforce strict XML well-formedness on every generated SVG
+    svgs = sorted(FIG_DIR.glob("*.svg"))
+    for svg_path in svgs:
+        ET.parse(svg_path)
+    print(f"Generated and XML-validated {len(svgs)} journal-style SVG figures in {FIG_DIR}")
+
+    # Optional: rasterize 2x Retina PNG copies for universal GitHub/mobile rendering
+    try:
+        from playwright.sync_api import sync_playwright
+
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            page = browser.new_page(device_scale_factor=2)
+            for svg_path in svgs:
+                page.goto(svg_path.as_uri())
+                page.locator("svg").screenshot(path=str(svg_path.with_suffix(".png")))
+            browser.close()
+        print(f"Rasterized {len(svgs)} 2x Retina PNG figures in {FIG_DIR}")
+    except ImportError:
+        pass
 
 
 if __name__ == "__main__":

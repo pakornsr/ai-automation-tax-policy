@@ -33,11 +33,11 @@ This working paper evaluates five competing tax-policy architectures (factor-tax
 
 | Figure | Description |
 | :--- | :--- |
-| ![Figure 1](figures/fig1_us_tax_wedge_and_revenue.svg) | **Figure 1.** Asymmetric U.S. factor tax rates (2000–2026 OBBBA) and CBO federal revenue reliance on individual income and payroll taxes (FY2025–FY2026). |
-| ![Figure 2](figures/fig2_ge_welfare_frontier.svg) | **Figure 2.** Revenue-neutral general equilibrium welfare frontier (utilitarian vs. inequality-averse CEV) and counterfactual comparison across six policy designs. |
-| ![Figure 3](figures/fig3_dynamic_transition_and_trade.svg) | **Figure 3.** 30-year optimal dynamic transition tax path $\tau_a^*(t)$ under borrowing constraints (left) and open-economy Armington tradable-sector employment response (right). |
-| ![Figure 4](figures/fig4_rand_foc_and_arbitrage.svg) | **Figure 4.** RAND progressive profit-per-worker schedule, exact FOC implicit retention wedge $\Sigma_{\text{RAND}}(\pi_L)$, conglomerate dilution arbitrage, and firm adoption across $\pi \in [0.9, 3.0]$. |
-| ![Figure 5](figures/fig5_hiring_subsidy_fiscal_trajectory.svg) | **Figure 5.** Empirical hiring-credit leakage (WOTC 96%, ERC >\$230B) and 10-year annual fiscal outlays (% of GDP) under sustained AI cost declines. |
+| ![Figure 1](figures/fig1_us_tax_wedge_and_revenue.png) | **Figure 1.** Asymmetric U.S. factor tax rates (2000–2026 OBBBA) and CBO federal revenue reliance on individual income and payroll taxes (FY2025–FY2026). ([SVG](figures/fig1_us_tax_wedge_and_revenue.svg)) |
+| ![Figure 2](figures/fig2_ge_welfare_frontier.png) | **Figure 2.** Revenue-neutral general equilibrium welfare frontier (utilitarian vs. inequality-averse CEV) and counterfactual comparison across six policy designs. ([SVG](figures/fig2_ge_welfare_frontier.svg)) |
+| ![Figure 3](figures/fig3_dynamic_transition_and_trade.png) | **Figure 3.** 30-year optimal dynamic transition tax path $\tau_a^*(t)$ under borrowing constraints (left) and open-economy Armington tradable-sector employment response (right). ([SVG](figures/fig3_dynamic_transition_and_trade.svg)) |
+| ![Figure 4](figures/fig4_rand_foc_and_arbitrage.png) | **Figure 4.** RAND progressive profit-per-worker schedule, exact FOC implicit retention wedge $\Sigma_{\text{RAND}}(\pi_L)$, conglomerate dilution arbitrage, and firm adoption across $\pi \in [0.9, 3.0]$. ([SVG](figures/fig4_rand_foc_and_arbitrage.svg)) |
+| ![Figure 5](figures/fig5_hiring_subsidy_fiscal_trajectory.png) | **Figure 5.** Empirical hiring-credit leakage (WOTC 96%, ERC >\$230B) and 10-year annual fiscal outlays (% of GDP) under sustained AI cost declines. ([SVG](figures/fig5_hiring_subsidy_fiscal_trajectory.svg)) |
 
 ---
 

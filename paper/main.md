@@ -20,7 +20,7 @@ Public finance in high-income economies rests on an implicit bet that labor will
 
 At the exact moment generative artificial intelligence entered routine white-collar workflows, federal tax legislation widened the gap between the taxation of human workers and the taxation of software and machines. Employers face a statutory 7.65 percent FICA payroll tax on wages up to the 2026 Social Security taxable maximum of \$184,500 (6.2 percent OASDI plus an uncapped 1.45 percent Medicare tax), matched by another 7.65 percent on the employee side, alongside federal and state unemployment insurance and progressive personal income taxes. Acemoglu, Manera, and Restrepo (2020) estimate the resulting effective tax rate on U.S. labor at over 28.5 percent, and roughly 33.5 percent once implicit marginal rates from benefit phase-outs are included. By contrast, on July 4, 2025, the One Big Beautiful Bill Act (OBBBA, Public Law 119-21) permanently restored 100 percent first-year bonus depreciation under IRC § 168(k) for qualified equipment and off-the-shelf software placed in service on or after January 19, 2025, and enacted IRC § 174A restoring immediate expensing for domestic research, experimentation, and software development for tax years beginning after December 31, 2024. Under standard Hall–Jorgenson (1967) user-cost arithmetic, 100 percent expensing pushes the marginal effective tax rate on equity-financed equipment and software to 0.0 percent and, when paired with partial debt-interest deductibility, into negative territory (a net marginal subsidy of -4.38 percent under a 20 percent debt share; Figure 1).
 
-![Figure 1: Asymmetric U.S. Factor Taxation and Labor-Dependent Federal Revenues](../figures/fig1_us_tax_wedge_and_revenue.svg)
+![Figure 1: Asymmetric U.S. Factor Taxation and Labor-Dependent Federal Revenues](../figures/fig1_us_tax_wedge_and_revenue.png)
 
 This asymmetry raises a central question for public finance and industrial organization: *when firms can substitute artificial intelligence and robotics for human labor, which tax and subsidy reforms improve economic welfare without undermining corporate profitability, product quality, innovation, or international competitiveness?*
 
@@ -283,7 +283,7 @@ Table 2 reports steady-state general equilibrium outcomes across seven policy re
 
 *Source: Revenue-neutral steady-state equilibria solved in `analysis/ge_automation_model.py` (`module2_ge_task_model`). Medium-run baseline uses $\varepsilon_K = 0.45$, $\varepsilon_L = 0.60$, $\sigma = 0.80$, $\alpha_n = 0.18$.*
 
-![Figure 2: General Equilibrium Welfare Frontier and Counterfactual Comparison](../figures/fig2_ge_welfare_frontier.svg)
+![Figure 2: General Equilibrium Welfare Frontier and Counterfactual Comparison](../figures/fig2_ge_welfare_frontier.png)
 
 Four quantitative results stand out in Figure 2 and Table 2:
 
@@ -302,7 +302,7 @@ Solving our 30-year discrete-time dynamic transition problem (`module3_dynamic_t
 
 Our companion calibration of Costinot and Werning's (2023) sufficient-statistic formula across automating-capital demand elasticities $\varepsilon_{K_a} \in [1.0, 2.0]$ and empirical wage-inequality semi-elasticities $[0.005, 0.018]$ confirms a narrow optimal predistribution range of **0.50 to 3.60 percent**.
 
-![Figure 3: Dynamic Optimal Transition Path and Open-Economy Armington Trade Constraints](../figures/fig3_dynamic_transition_and_trade.svg)
+![Figure 3: Dynamic Optimal Transition Path and Open-Economy Armington Trade Constraints](../figures/fig3_dynamic_transition_and_trade.png)
 
 ### 7.3 Open-Economy Armington Trade Simulation
 
@@ -327,7 +327,7 @@ Figure 4 and Table 3 summarize our exact evaluation of the RAND progressive prof
 
 *Source: Closed-form FOC evaluation from `analysis/ge_automation_model.py` (`module5_rand_progressive_tax`).*
 
-![Figure 4: Progressive Profit-per-Worker Taxation: First-Order Condition & Firm Adoption](../figures/fig4_rand_foc_and_arbitrage.svg)
+![Figure 4: Progressive Profit-per-Worker Taxation: First-Order Condition & Firm Adoption](../figures/fig4_rand_foc_and_arbitrage.png)
 
 In Panel B, a baseline mid-sized firm (100 FTEs at \$80,000 wage, \$10.0 million pre-tax profit = \$100k/FTE) decides whether to replace 50 workers with AI across pre-tax productivity-to-cost multipliers $\pi \in [0.9, 3.0]$:
 
@@ -343,7 +343,7 @@ Finally, Figure 5B models an open-ended wage subsidy $s_t = 1 - e^{-g_q t}$ cali
 * Even under **impossible zero-leakage targeting** (0 percent inframarginal spillover), holding employment constant against a **10 percent annual drop in AI costs** requires a **63.21 percent wage subsidy by year 10**, costing **9.17 percent of GDP per year**.
 * Under a **moderate 50 percent spillover** onto adjacent payroll (still vastly cleaner than WOTC's empirical 96 percent inframarginality; Jain et al., 2026), annual outlays reach **11.41 percent of GDP** at $g_q = 5\%$, **18.33 percent of GDP** at $g_q = 10\%$ (exceeding the *entire* 17.2 percent of GDP U.S. federal tax base in FY2025), and **22.53 percent of GDP** at $g_q = 15\%$.
 
-![Figure 5: Empirical Hiring-Credit Leakage and 10-Year Fiscal Blowup](../figures/fig5_hiring_subsidy_fiscal_trajectory.svg)
+![Figure 5: Empirical Hiring-Credit Leakage and 10-Year Fiscal Blowup](../figures/fig5_hiring_subsidy_fiscal_trajectory.png)
 
 ---
 
