@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 515" width="1120" height="515">
+<rect width="1120" height="515" fill="#FFFFFF"/>
+<text x="36" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" fill="#1A1E24">Figure 2. General Equilibrium Welfare Frontier and Revenue-Neutral Policy Counterfactuals</text>
+<text x="36" y="54" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.8" fill="#4E5865">CES task GE model (σ=0.80, εL=0.60, εK=0.45; max Walras residual 3.6×10⁻¹²). Left: Revenue-neutral automation surcharge frontier. Right: Scenario comparison.</text>
+<line x1="36" y1="66" x2="1084" y2="66" stroke="#E6E9ED" stroke-width="1.5"/>
+<text x="36" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1B365D">A. Revenue-Neutral Welfare &amp; Output Frontier (Recycled to Labor)</text>
+<line x1="82" y1="408.0" x2="530" y2="408.0" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="412.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-4%</text>
+<line x1="82" y1="375.8" x2="530" y2="375.8" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="379.8" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-3%</text>
+<line x1="82" y1="343.6" x2="530" y2="343.6" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="347.6" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-2%</text>
+<line x1="82" y1="311.3" x2="530" y2="311.3" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="315.3" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-1%</text>
+<line x1="82" y1="279.1" x2="530" y2="279.1" stroke="#1A1E24" stroke-width="1.3"/>
+<text x="73" y="283.1" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+0%</text>
+<line x1="82" y1="246.9" x2="530" y2="246.9" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="250.9" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+1%</text>
+<line x1="82" y1="214.7" x2="530" y2="214.7" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="218.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+2%</text>
+<line x1="82" y1="182.4" x2="530" y2="182.4" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="186.4" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+3%</text>
+<line x1="82" y1="150.2" x2="530" y2="150.2" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="154.2" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+4%</text>
+<line x1="82" y1="118.0" x2="530" y2="118.0" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="122.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+5%</text>
+<line x1="82.0" y1="118" x2="82.0" y2="408" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="82.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">0%</text>
+<line x1="156.7" y1="118" x2="156.7" y2="408" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="156.7" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">5%</text>
+<line x1="231.3" y1="118" x2="231.3" y2="408" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="231.3" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">10%</text>
+<line x1="306.0" y1="118" x2="306.0" y2="408" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="306.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">15%</text>
+<line x1="380.7" y1="118" x2="380.7" y2="408" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="380.7" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">20%</text>
+<line x1="455.3" y1="118" x2="455.3" y2="408" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="455.3" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">25%</text>
+<line x1="530.0" y1="118" x2="530.0" y2="408" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="530.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">30%</text>
+<text x="306.0" y="445" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#1A1E24">Automating-Capital Surcharge τa (%) — Revenues Recycled to Labor Tax Cut</text>
+<text x="24" y="263.0" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" fill="#1A1E24" transform="rotate(-90 24 263.0)">Change vs. U.S. 2026 Status Quo (%)</text>
+<rect x="82.0" y="118" width="179.2" height="290" fill="#2A7B7B" fill-opacity="0.08"/>
+<text x="171.6" y="134" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#2A7B7B">Efficiency-improving</text>
+<text x="171.6" y="146" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" fill="#4E5865">(CEV_util &gt; 0)</text>
+<polyline points="82.0,279.1 96.9,263.8 111.9,249.8 126.8,237.0 141.7,225.4 156.7,214.8 171.6,205.2 186.5,196.6 201.5,188.9 216.4,182.1 231.3,176.1 246.3,170.8 261.2,166.3 276.1,162.5 291.1,159.3 306.0,156.8 320.9,154.9 335.9,153.5 350.8,152.6 365.7,152.3 380.7,152.4 395.6,153.0 410.5,154.1 425.5,155.5 440.4,157.3 455.3,159.5 470.3,162.1 485.2,165.0 500.1,168.2 515.1,171.7 530.0,175.5" fill="none" stroke="#1B365D" stroke-width="2.6"/>
+<polyline points="82.0,279.1 96.9,267.3 111.9,256.1 126.8,245.6 141.7,235.8 156.7,226.5 171.6,217.9 186.5,209.7 201.5,202.0 216.4,194.9 231.3,188.2 246.3,182.0 261.2,176.1 276.1,170.7 291.1,165.6 306.0,160.9 320.9,156.5 335.9,152.5 350.8,148.8 365.7,145.4 380.7,142.3 395.6,139.5 410.5,136.9 425.5,134.6 440.4,132.5 455.3,130.6 470.3,129.0 485.2,127.6 500.1,126.4 515.1,125.4 530.0,124.6" fill="none" stroke="#2A7B7B" stroke-width="2.1" stroke-dasharray="6,3"/>
+<polyline points="82.0,279.1 96.9,274.3 111.9,270.2 126.8,266.8 141.7,264.0 156.7,261.8 171.6,260.1 186.5,258.9 201.5,258.2 216.4,258.0 231.3,258.3 246.3,258.9 261.2,259.9 276.1,261.4 291.1,263.1 306.0,265.3 320.9,267.7 335.9,270.4 350.8,273.4 365.7,276.8 380.7,280.3 395.6,284.1 410.5,288.2 425.5,292.5 440.4,297.0 455.3,301.7 470.3,306.5 485.2,311.6 500.1,316.8 515.1,322.3 530.0,327.8" fill="none" stroke="#C67D1B" stroke-width="2.0" stroke-dasharray="3,2"/>
+<polyline points="82.0,279.1 96.9,276.4 111.9,274.3 126.8,272.6 141.7,271.4 156.7,270.6 171.6,270.2 186.5,270.3 201.5,270.7 216.4,271.4 231.3,272.5 246.3,273.9 261.2,275.6 276.1,277.5 291.1,279.8 306.0,282.2 320.9,284.9 335.9,287.9 350.8,291.0 365.7,294.4 380.7,297.9 395.6,301.6 410.5,305.5 425.5,309.6 440.4,313.8 455.3,318.2 470.3,322.6 485.2,327.3 500.1,332.0 515.1,336.9 530.0,341.8" fill="none" stroke="#B22222" stroke-width="2.5"/>
+<circle cx="171.6" cy="270.2" r="4.8" fill="#B22222" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="177.6" y="261.2" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#B22222">Util. opt: 6% (+0.28%)</text>
+<circle cx="365.7" cy="152.3" r="4.8" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="365.7" y="142.3" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" font-weight="bold" fill="#1B365D">Ineq. opt: 19% (Ω≈0.99)</text>
+<rect x="87" y="331" width="212" height="70" fill="#FFFFFF" fill-opacity="0.93" stroke="#E6E9ED" stroke-width="1" rx="3"/>
+<line x1="92" y1="342" x2="112" y2="342" stroke="#1B365D" stroke-width="2.3"/>
+<text x="118" y="345.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.4" fill="#1A1E24">Inequality-averse CEV (ρ=0.75)</text>
+<line x1="92" y1="358" x2="112" y2="358" stroke="#2A7B7B" stroke-width="2.3" stroke-dasharray="6,3"/>
+<text x="118" y="361.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.4" fill="#1A1E24">Employment change ΔL (%)</text>
+<line x1="92" y1="374" x2="112" y2="374" stroke="#C67D1B" stroke-width="2.3" stroke-dasharray="3,2"/>
+<text x="118" y="377.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.4" fill="#1A1E24">Net output change ΔY_net (%)</text>
+<line x1="92" y1="390" x2="112" y2="390" stroke="#B22222" stroke-width="2.3"/>
+<text x="118" y="393.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.4" fill="#1A1E24">Utilitarian CEV (ρ=0)</text>
+<line x1="82" y1="118" x2="82" y2="408" stroke="#1A1E24" stroke-width="1.2"/>
+<text x="565" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1B365D">B. Counterfactual Comparison (ΔL, ΔY_net, Utilitarian CEV)</text>
+<line x1="720.0" y1="118" x2="720.0" y2="408" stroke="#E6E9ED" stroke-width="1"/>
+<text x="720.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-12%</text>
+<line x1="780.0" y1="118" x2="780.0" y2="408" stroke="#E6E9ED" stroke-width="1"/>
+<text x="780.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-9%</text>
+<line x1="840.0" y1="118" x2="840.0" y2="408" stroke="#E6E9ED" stroke-width="1"/>
+<text x="840.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-6%</text>
+<line x1="900.0" y1="118" x2="900.0" y2="408" stroke="#E6E9ED" stroke-width="1"/>
+<text x="900.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-3%</text>
+<line x1="960.0" y1="118" x2="960.0" y2="408" stroke="#1A1E24" stroke-width="1.3"/>
+<text x="960.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+0%</text>
+<line x1="1020.0" y1="118" x2="1020.0" y2="408" stroke="#E6E9ED" stroke-width="1"/>
+<text x="1020.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+3%</text>
+<line x1="1080.0" y1="118" x2="1080.0" y2="408" stroke="#E6E9ED" stroke-width="1"/>
+<text x="1080.0" y="425" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+6%</text>
+<text x="900.0" y="445" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" fill="#1A1E24">Percentage Change Relative to U.S. 2026 Status Quo</text>
+<text x="710" y="136.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.3" font-weight="bold" fill="#1A1E24">Econ. Depreciation Parity</text>
+<text x="710" y="149.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.9" fill="#4E5865">τKa=25%, cut labor tax</text>
+<rect x="960.0" y="123.0" width="40.6" height="9.5" fill="#2A7B7B" rx="1.5"/>
+<text x="1004.6" y="131.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#2A7B7B">+2.0%</text>
+<rect x="960.0" y="135.0" width="12.2" height="9.5" fill="#C67D1B" rx="1.5"/>
+<text x="976.2" y="143.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#C67D1B">+0.6%</text>
+<rect x="960.0" y="147.0" width="5.5" height="9.5" fill="#B22222" rx="1.5"/>
+<text x="969.5" y="155.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B22222">+0.3%</text>
+<text x="710" y="184.33333333333334" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.3" font-weight="bold" fill="#1A1E24">Second-Best 10% Auto Tax</text>
+<text x="710" y="197.33333333333334" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.9" fill="#4E5865">Keep τKa=5%, +10% surcharge</text>
+<rect x="960.0" y="171.3" width="56.4" height="9.5" fill="#2A7B7B" rx="1.5"/>
+<text x="1020.4" y="179.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#2A7B7B">+2.8%</text>
+<rect x="960.0" y="183.3" width="13.0" height="9.5" fill="#C67D1B" rx="1.5"/>
+<text x="977.0" y="191.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#C67D1B">+0.7%</text>
+<rect x="960.0" y="195.3" width="4.1" height="9.5" fill="#B22222" rx="1.5"/>
+<text x="968.1" y="203.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B22222">+0.2%</text>
+<text x="710" y="232.66666666666669" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.3" font-weight="bold" fill="#1A1E24">Rebalance + 5% Transition</text>
+<text x="710" y="245.66666666666669" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.9" fill="#4E5865">τKa=25% + 5% surcharge</text>
+<rect x="960.0" y="219.7" width="62.2" height="9.5" fill="#2A7B7B" rx="1.5"/>
+<text x="1026.2" y="227.7" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#2A7B7B">+3.1%</text>
+<rect x="960.0" y="231.7" width="12.2" height="9.5" fill="#C67D1B" rx="1.5"/>
+<text x="976.2" y="239.7" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#C67D1B">+0.6%</text>
+<rect x="960.0" y="243.7" width="2.7" height="9.5" fill="#B22222" rx="1.5"/>
+<text x="966.7" y="251.7" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B22222">+0.1%</text>
+<text x="710" y="281.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.3" font-weight="bold" fill="#1A1E24">Heavy 25% Punitive AI Tax</text>
+<text x="710" y="294.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.9" fill="#4E5865">τKa=25% + 25% surcharge</text>
+<rect x="960.0" y="268.0" width="96.4" height="9.5" fill="#2A7B7B" rx="1.5"/>
+<text x="1060.4" y="276.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#2A7B7B">+4.8%</text>
+<rect x="925.0" y="280.0" width="35.0" height="9.5" fill="#C67D1B" rx="1.5"/>
+<text x="921.0" y="288.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#C67D1B">-1.8%</text>
+<rect x="916.7" y="292.0" width="43.3" height="9.5" fill="#B22222" rx="1.5"/>
+<text x="912.7" y="300.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B22222">-2.2%</text>
+<text x="710" y="329.33333333333337" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.3" font-weight="bold" fill="#1A1E24">Open-Economy Parity (εK=∞)</text>
+<text x="710" y="342.33333333333337" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.9" fill="#4E5865">Unilateral mobile-capital test</text>
+<rect x="938.4" y="316.3" width="21.6" height="9.5" fill="#2A7B7B" rx="1.5"/>
+<text x="934.4" y="324.3" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#2A7B7B">-1.1%</text>
+<rect x="852.4" y="328.3" width="107.6" height="9.5" fill="#C67D1B" rx="1.5"/>
+<text x="848.4" y="336.3" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#C67D1B">-5.4%</text>
+<rect x="934.1" y="340.3" width="25.9" height="9.5" fill="#B22222" rx="1.5"/>
+<text x="930.1" y="348.3" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B22222">-1.3%</text>
+<text x="710" y="377.6666666666667" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.3" font-weight="bold" fill="#1A1E24">Leaky 25% Hiring Subsidy</text>
+<text x="710" y="390.6666666666667" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.9" fill="#4E5865">80% inframarginal + 25.6% VAT</text>
+<rect x="756.0" y="364.7" width="204.0" height="9.5" fill="#2A7B7B" rx="1.5"/>
+<text x="752.0" y="372.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#2A7B7B">-10.2%</text>
+<rect x="757.8" y="376.7" width="202.2" height="9.5" fill="#C67D1B" rx="1.5"/>
+<text x="753.8" y="384.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#C67D1B">-10.1%</text>
+<rect x="887.5" y="388.7" width="72.5" height="9.5" fill="#B22222" rx="1.5"/>
+<text x="883.5" y="396.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" font-weight="bold" fill="#B22222">-3.6%</text>
+<rect x="720" y="102" width="10" height="8" fill="#2A7B7B" rx="1"/>
+<text x="734" y="109" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.5" fill="#1A1E24">Employment ΔL</text>
+<rect x="826" y="102" width="10" height="8" fill="#C67D1B" rx="1"/>
+<text x="840" y="109" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.5" fill="#1A1E24">Net Output ΔY</text>
+<rect x="930" y="102" width="10" height="8" fill="#B22222" rx="1"/>
+<text x="944" y="109" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.5" fill="#1A1E24">Utilitarian CEV</text>
+<line x1="36" y1="469" x2="1084" y2="469" stroke="#E6E9ED" stroke-width="1"/>
+<text x="36" y="487" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Notes: Revenue-neutral steady-state GE solutions from analysis/ge_automation_model.py holding real government spending G fixed at the U.S. 2026 baseline.</text>
+<text x="36" y="502" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Utilitarian CEV includes exact GHH labor and capital-supply disutilities (Envelope Theorem); Open-Economy sensitivity sets εK = ∞ (Harberger/Chamley-Judd benchmark).</text>
+</svg>

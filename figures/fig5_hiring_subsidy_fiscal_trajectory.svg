@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 495" width="1120" height="495">
+<rect width="1120" height="495" fill="#FFFFFF"/>
+<text x="36" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" fill="#1A1E24">Figure 5. Why Open-Ended Human-Hiring Subsidies Fail: Empirical Leakage and Fiscal Dynamics</text>
+<text x="36" y="54" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.8" fill="#4E5865">Left: Empirical inframarginality in WOTC (96%) and ERC fiscal overrun (2.7×). Right: 10-year annual fiscal cost (% of GDP) to offset falling AI costs.</text>
+<line x1="36" y1="66" x2="1084" y2="66" stroke="#E6E9ED" stroke-width="1.5"/>
+<text x="36" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1B365D">A. Empirical Track Record of U.S. Employment Tax Credits</text>
+<text x="42" y="134" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="bold" fill="#1A1E24">1. Work Opportunity Tax Credit (WOTC): 96% Inframarginal Hires</text>
+<text x="42" y="150" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Jain, Mommaerts &amp; Weaver (May 2026, NBER WP 35229) · &gt;$1.5B/yr, &gt;2M claims/yr</text>
+<rect x="42" y="162" width="460.8" height="34" fill="#B22222" rx="3"/>
+<rect x="504.8" y="162" width="17.2" height="34" fill="#2A7B7B" rx="3"/>
+<text x="272.4" y="183" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#FFFFFF">96% Would Have Been Hired Anyway (Windfall)</text>
+<text x="522.0" y="212" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#2A7B7B">~4% marginal net hires</text>
+<line x1="42" y1="230" x2="522" y2="230" stroke="#E6E9ED" stroke-width="1"/>
+<text x="42" y="254" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="bold" fill="#1A1E24">2. Employee Retention Credit (ERC): 2.7× Cost Escalation</text>
+<text x="42" y="270" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Initial JCT score vs. reported outlays prior to Sept. 2023 IRS moratorium (GAO/IRS)</text>
+<text x="42" y="302" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">Initial JCT Score</text>
+<rect x="150" y="288" width="116.1" height="22" fill="#1B365D" rx="2"/>
+<text x="272.1" y="303" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#1B365D">$85B</text>
+<text x="42" y="338" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" font-weight="bold" fill="#1A1E24">Reported Outlays</text>
+<rect x="150" y="324" width="314.2" height="22" fill="#B22222" rx="2"/>
+<text x="470.2" y="339" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#B22222">&gt;$230B</text>
+<rect x="42" y="362" width="480" height="34" fill="#F4F7FA" stroke="#C9D6E4" stroke-width="1" rx="3"/>
+<text x="52" y="383" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.6" fill="#1A1E24">Cahuc, Carcillo &amp; Le Barbanchon (2019, REStud): hiring credits avoid heavy deadweight loss only if temporary.</text>
+<text x="576" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1B365D">B. Annual Subsidy Cost to Hold Human Employment Flat (% of GDP)</text>
+<line x1="612" y1="398.0" x2="1080" y2="398.0" stroke="#E6E9ED" stroke-width="1"/>
+<text x="604" y="402.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">0%</text>
+<line x1="612" y1="351.3" x2="1080" y2="351.3" stroke="#E6E9ED" stroke-width="1"/>
+<text x="604" y="355.3" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">4%</text>
+<line x1="612" y1="304.7" x2="1080" y2="304.7" stroke="#E6E9ED" stroke-width="1"/>
+<text x="604" y="308.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">8%</text>
+<line x1="612" y1="258.0" x2="1080" y2="258.0" stroke="#E6E9ED" stroke-width="1"/>
+<text x="604" y="262.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">12%</text>
+<line x1="612" y1="211.3" x2="1080" y2="211.3" stroke="#E6E9ED" stroke-width="1"/>
+<text x="604" y="215.3" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">16%</text>
+<line x1="612" y1="164.7" x2="1080" y2="164.7" stroke="#E6E9ED" stroke-width="1"/>
+<text x="604" y="168.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">20%</text>
+<line x1="612" y1="118.0" x2="1080" y2="118.0" stroke="#E6E9ED" stroke-width="1"/>
+<text x="604" y="122.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">24%</text>
+<line x1="612.0" y1="118" x2="612.0" y2="398" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="612.0" y="415" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">Yr 0</text>
+<line x1="705.6" y1="118" x2="705.6" y2="398" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="705.6" y="415" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">Yr 2</text>
+<line x1="799.2" y1="118" x2="799.2" y2="398" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="799.2" y="415" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">Yr 4</text>
+<line x1="892.8" y1="118" x2="892.8" y2="398" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="892.8" y="415" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">Yr 6</text>
+<line x1="986.4" y1="118" x2="986.4" y2="398" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="986.4" y="415" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">Yr 8</text>
+<line x1="1080.0" y1="118" x2="1080.0" y2="398" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="1080.0" y="415" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">Yr 10</text>
+<text x="846.0" y="435" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" fill="#1A1E24">Years of Sustained AI Unit-Cost Decline (g_q per year)</text>
+<text x="568" y="258.0" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1A1E24" transform="rotate(-90 568 258.0)">Annual Fiscal Outlay (% of U.S. GDP)</text>
+<line x1="612" y1="197.3" x2="1080" y2="197.3" stroke="#5B6770" stroke-width="1.5" stroke-dasharray="6,3"/>
+<text x="620" y="210.3" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#5B6770">Total U.S. Federal Revenue (17.2% of GDP, FY2025)</text>
+<polyline points="612.0,398.0 658.8,350.9 705.6,310.3 752.4,275.4 799.2,245.4 846.0,219.5 892.8,197.2 939.6,178.1 986.4,161.5 1033.2,147.4 1080.0,135.1" fill="none" stroke="#B22222" stroke-width="2.5"/>
+<circle cx="1080.0" cy="135.1" r="3.8" fill="#B22222" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1074.0" y="129.1" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#B22222">22.5%</text>
+<polyline points="612.0,398.0 658.8,365.8 705.6,336.6 752.4,310.3 799.2,286.5 846.0,264.9 892.8,245.4 939.6,227.7 986.4,211.7 1033.2,197.2 1080.0,184.2" fill="none" stroke="#C67D1B" stroke-width="2.5"/>
+<circle cx="1080.0" cy="184.2" r="3.8" fill="#C67D1B" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1074.0" y="178.2" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#C67D1B">18.3%</text>
+<polyline points="612.0,398.0 658.8,381.6 705.6,365.8 752.4,350.9 799.2,336.6 846.0,323.2 892.8,310.3 939.6,298.1 986.4,286.5 1033.2,275.4 1080.0,264.9" fill="none" stroke="#1B365D" stroke-width="2.5"/>
+<circle cx="1080.0" cy="264.9" r="3.8" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1074.0" y="258.9" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#1B365D">11.4%</text>
+<polyline points="612.0,398.0 658.8,381.9 705.6,367.3 752.4,354.1 799.2,342.2 846.0,331.4 892.8,321.7 939.6,312.8 986.4,304.9 1033.2,297.7 1080.0,291.0" fill="none" stroke="#2A7B7B" stroke-width="2.5" stroke-dasharray="6,3"/>
+<circle cx="1080.0" cy="291.0" r="3.8" fill="#2A7B7B" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1074.0" y="285.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#2A7B7B">9.2%</text>
+<rect x="617" y="121" width="268" height="66" fill="#FFFFFF" fill-opacity="0.94" stroke="#E6E9ED" stroke-width="1" rx="3"/>
+<line x1="622" y1="131.0" x2="640" y2="131.0" stroke="#B22222" stroke-width="2.3"/>
+<text x="646" y="134.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">15%/yr AI cost drop (broad 50% spillover)</text>
+<line x1="622" y1="146.2" x2="640" y2="146.2" stroke="#C67D1B" stroke-width="2.3"/>
+<text x="646" y="149.7" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">10%/yr AI cost drop (broad 50% spillover)</text>
+<line x1="622" y1="161.4" x2="640" y2="161.4" stroke="#1B365D" stroke-width="2.3"/>
+<text x="646" y="164.9" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">5%/yr AI cost drop (broad 50% spillover)</text>
+<line x1="622" y1="176.6" x2="640" y2="176.6" stroke="#2A7B7B" stroke-width="2.3" stroke-dasharray="6,3"/>
+<text x="646" y="180.1" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">10%/yr AI cost drop (perfect 0% leakage)</text>
+<line x1="612" y1="118" x2="612" y2="398" stroke="#1A1E24" stroke-width="1.2"/>
+<line x1="612" y1="398" x2="1080" y2="398" stroke="#1A1E24" stroke-width="1.2"/>
+<line x1="36" y1="449" x2="1084" y2="449" stroke="#E6E9ED" stroke-width="1"/>
+<text x="36" y="467" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Sources: Panel A — Jain, Mommaerts &amp; Weaver (May 2026, NBER WP 35229); GAO, IRS &amp; JCT evaluations of the Employee Retention Credit; Cahuc et al. (2019, REStud).</text>
+<text x="36" y="482" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Panel B — Calibrated dynamic subsidy simulation (analysis/ge_automation_model.py): 25% of U.S. payroll AI-exposed (14.5% of GDP); required wage offset s_t = 1 − exp(−g_q·t).</text>
+</svg>

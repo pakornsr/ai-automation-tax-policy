@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 505" width="1120" height="505">
+<rect width="1120" height="505" fill="#FFFFFF"/>
+<text x="36" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" fill="#1A1E24">Figure 4. Progressive Profit-per-Worker Taxation: First-Order Condition &amp; Firm Adoption</text>
+<text x="36" y="54" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.8" fill="#4E5865">RAND framework (Price &amp; Wenger, Aug 2026). Left: Effective/marginal tax &amp; derived implicit retention wedge Σ_RAND(πL). Right: Net profit gain from 50% AI substitution.</text>
+<line x1="36" y1="66" x2="1084" y2="66" stroke="#E6E9ED" stroke-width="1.5"/>
+<text x="36" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1B365D">A. Progressive Π/L Schedule &amp; Implicit Retention Wedge Σ_RAND</text>
+<line x1="82" y1="403.0" x2="510" y2="403.0" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="407.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#1B365D">0%</text>
+<line x1="82" y1="339.7" x2="510" y2="339.7" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="343.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#1B365D">10%</text>
+<line x1="82" y1="276.3" x2="510" y2="276.3" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="280.3" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#1B365D">20%</text>
+<line x1="82" y1="213.0" x2="510" y2="213.0" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="217.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#1B365D">30%</text>
+<line x1="82" y1="149.7" x2="510" y2="149.7" stroke="#E6E9ED" stroke-width="1"/>
+<text x="73" y="153.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#1B365D">40%</text>
+<text x="518" y="407.0" text-anchor="start" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#B22222">$0k</text>
+<text x="518" y="312.0" text-anchor="start" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#B22222">$100k</text>
+<text x="518" y="217.0" text-anchor="start" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#B22222">$200k</text>
+<text x="518" y="122.0" text-anchor="start" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#B22222">$300k</text>
+<line x1="82.0" y1="118" x2="82.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="82.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">$0</text>
+<line x1="189.0" y1="118" x2="189.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="189.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">$500k</text>
+<line x1="296.0" y1="118" x2="296.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="296.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">$1.0M</text>
+<line x1="403.0" y1="118" x2="403.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="403.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">$1.5M</text>
+<line x1="510.0" y1="118" x2="510.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="510.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">$2.0M</text>
+<text x="296.0" y="440" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" fill="#1A1E24">Pre-Tax Profit per Full-Time Equivalent Worker (πL = Π / L)</text>
+<text x="24" y="260.5" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1B365D" transform="rotate(-90 24 260.5)">Corporate Tax Rate (%)</text>
+<text x="554" y="260.5" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#B22222" transform="rotate(90 554 260.5)">Implicit Retention Wedge Σ_RAND ($k/FTE)</text>
+<line x1="82" y1="270.0" x2="510" y2="270.0" stroke="#5B6770" stroke-width="1.3" stroke-dasharray="5,3"/>
+<polyline points="87.3,308.0 92.7,308.0 98.0,270.0 103.4,270.0 108.8,270.0 114.1,270.0 119.4,225.7 124.8,225.7 130.2,225.7 135.5,225.7 140.8,225.7 146.2,225.7 151.6,225.7 156.9,225.7 162.2,225.7 167.6,225.7 172.9,225.7 178.3,225.7 183.6,225.7 189.0,225.7 194.4,181.3 199.7,181.3 205.1,181.3 210.4,181.3 215.8,181.3 221.1,181.3 226.5,181.3 231.8,181.3 237.2,181.3 242.5,181.3 247.8,181.3 253.2,181.3 258.5,181.3 263.9,181.3 269.2,181.3 274.6,181.3 280.0,181.3 285.3,181.3 290.6,181.3 296.0,181.3 301.4,181.3 306.7,181.3 312.0,181.3 317.4,181.3 322.8,181.3 328.1,181.3 333.5,181.3 338.8,181.3 344.2,181.3 349.5,181.3 354.8,181.3 360.2,181.3 365.6,181.3 370.9,181.3 376.2,181.3 381.6,181.3 386.9,181.3 392.3,181.3 397.7,181.3 403.0,181.3 408.3,137.0 413.7,137.0 419.1,137.0 424.4,137.0 429.8,137.0 435.1,137.0 440.4,137.0 445.8,137.0 451.2,137.0 456.5,137.0 461.8,137.0 467.2,137.0 472.6,137.0 477.9,137.0 483.2,137.0 488.6,137.0 493.9,137.0 499.3,137.0 504.7,137.0 510.0,137.0" fill="none" stroke="#2A7B7B" stroke-width="1.8" stroke-dasharray="4,2"/>
+<polyline points="87.3,308.0 92.7,308.0 98.0,295.3 103.4,289.0 108.8,285.2 114.1,282.7 119.4,274.5 124.8,268.4 130.2,263.7 135.5,259.9 140.8,256.8 146.2,254.2 151.6,251.9 156.9,250.1 162.2,248.5 167.6,247.1 172.9,245.8 178.3,244.7 183.6,243.7 189.0,242.8 194.4,239.9 199.7,237.2 205.1,234.7 210.4,232.5 215.8,230.5 221.1,228.6 226.5,226.9 231.8,225.2 237.2,223.7 242.5,222.3 247.8,221.0 253.2,219.7 258.5,218.6 263.9,217.5 269.2,216.4 274.6,215.5 280.0,214.5 285.3,213.7 290.6,212.8 296.0,212.1 301.4,211.3 306.7,210.6 312.0,209.9 317.4,209.3 322.8,208.6 328.1,208.1 333.5,207.5 338.8,206.9 344.2,206.4 349.5,205.9 354.8,205.4 360.2,205.0 365.6,204.5 370.9,204.1 376.2,203.7 381.6,203.2 386.9,202.9 392.3,202.5 397.7,202.2 403.0,201.8 408.3,200.8 413.7,199.7 419.1,198.8 424.4,197.7 429.8,196.9 435.1,195.9 440.4,195.0 445.8,194.2 451.2,193.4 456.5,192.5 461.8,191.8 467.2,191.0 472.6,190.3 477.9,189.6 483.2,188.9 488.6,188.2 493.9,187.5 499.3,186.8 504.7,186.2 510.0,185.6" fill="none" stroke="#1B365D" stroke-width="2.6"/>
+<polyline points="87.3,403.0 92.7,403.0 98.0,399.4 103.4,399.4 108.8,399.4 114.1,399.4 119.4,385.2 124.8,385.2 130.2,385.2 135.5,385.2 140.8,385.2 146.2,385.2 151.6,385.2 156.9,385.2 162.2,385.2 167.6,385.2 172.9,385.2 178.3,385.2 183.6,385.2 189.0,385.2 194.4,332.1 199.7,332.1 205.1,332.1 210.4,332.1 215.8,332.1 221.1,332.1 226.5,332.1 231.8,332.1 237.2,332.1 242.5,332.1 247.8,332.1 253.2,332.1 258.5,332.1 263.9,332.1 269.2,332.1 274.6,332.1 280.0,332.1 285.3,332.1 290.6,332.1 296.0,332.1 301.4,332.1 306.7,332.1 312.0,332.1 317.4,332.1 322.8,332.1 328.1,332.1 333.5,332.1 338.8,332.1 344.2,332.1 349.5,332.1 354.8,332.1 360.2,332.1 365.6,332.1 370.9,332.1 376.2,332.1 381.6,332.1 386.9,332.1 392.3,332.1 397.7,332.1 403.0,332.1 408.3,151.6 413.7,151.6 419.1,151.6 424.4,151.6 429.8,151.6 435.1,151.6 440.4,151.6 445.8,151.6 451.2,151.6 456.5,151.6 461.8,151.6 467.2,151.6 472.6,151.6 477.9,151.6 483.2,151.6 488.6,151.6 493.9,151.6 499.3,151.6 504.7,151.6 510.0,151.6" fill="none" stroke="#B22222" stroke-width="2.6"/>
+<rect x="94" y="128" width="268" height="58" fill="#FFF4F4" stroke="#B22222" stroke-width="1" rx="3"/>
+<text x="102" y="143" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.6" font-weight="bold" fill="#B22222">Conglomerate Dilution Arbitrage (FOC Bounty):</text>
+<text x="102" y="158" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.1" fill="#1A1E24">AI Lab ($2M/FTE) + Retail ($20k/FTE) merger cuts</text>
+<text x="102" y="172" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.1" fill="#1A1E24">combined tax by $169.9M/yr (-42.3%) with 0 new hires.</text>
+<rect x="293" y="341" width="206" height="54" fill="#FFFFFF" fill-opacity="0.93" stroke="#E6E9ED" stroke-width="1" rx="3"/>
+<line x1="298" y1="351.0" x2="316" y2="351.0" stroke="#1B365D" stroke-width="2.3"/>
+<text x="322" y="354.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">Effective rate τ̄(πL) (left)</text>
+<line x1="298" y1="366.5" x2="316" y2="366.5" stroke="#2A7B7B" stroke-width="2.3" stroke-dasharray="4,2"/>
+<text x="322" y="370.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">Marginal rate τ′(πL) (left)</text>
+<line x1="298" y1="382.0" x2="316" y2="382.0" stroke="#B22222" stroke-width="2.3"/>
+<text x="322" y="385.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">FOC wedge Σ_RAND (right)</text>
+<line x1="82" y1="118" x2="82" y2="403" stroke="#1A1E24" stroke-width="1.2"/>
+<line x1="82" y1="403" x2="510" y2="403" stroke="#1A1E24" stroke-width="1.2"/>
+<text x="588" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1B365D">B. After-Tax Profit Gain from 50% AI Substitution (100→50 FTE)</text>
+<line x1="626" y1="403.0" x2="1080" y2="403.0" stroke="#E6E9ED" stroke-width="1"/>
+<text x="618" y="407.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-10%</text>
+<line x1="626" y1="338.2" x2="1080" y2="338.2" stroke="#1A1E24" stroke-width="1.3"/>
+<text x="618" y="342.2" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+0%</text>
+<line x1="626" y1="273.5" x2="1080" y2="273.5" stroke="#E6E9ED" stroke-width="1"/>
+<text x="618" y="277.5" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+10%</text>
+<line x1="626" y1="208.7" x2="1080" y2="208.7" stroke="#E6E9ED" stroke-width="1"/>
+<text x="618" y="212.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+20%</text>
+<line x1="626" y1="143.9" x2="1080" y2="143.9" stroke="#E6E9ED" stroke-width="1"/>
+<text x="618" y="147.9" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+30%</text>
+<line x1="647.6" y1="118" x2="647.6" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="647.6" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">1.0×</text>
+<line x1="755.7" y1="118" x2="755.7" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="755.7" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">1.5×</text>
+<line x1="863.8" y1="118" x2="863.8" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="863.8" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">2.0×</text>
+<line x1="971.9" y1="118" x2="971.9" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="971.9" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">2.5×</text>
+<line x1="1080.0" y1="118" x2="1080.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
+<text x="1080.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">3.0×</text>
+<text x="853.0" y="440" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" fill="#1A1E24">Pre-Tax AI Productivity-to-Cost Multiplier (π)</text>
+<text x="582" y="260.5" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1A1E24" transform="rotate(-90 582 260.5)">Change in Net After-Tax Profit (%)</text>
+<rect x="626.0" y="118" width="64.9" height="285" fill="#B22222" fill-opacity="0.08"/>
+<text x="658.4" y="134" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.4" font-weight="bold" fill="#B22222">So-so AI</text>
+<text x="658.4" y="146" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="8.6" fill="#4E5865">(π ≤ 1.2×)</text>
+<polyline points="626.0,328.5 636.8,314.3 647.6,301.6 658.4,290.0 669.2,279.5 680.0,270.0 690.9,261.2 701.7,253.1 712.5,245.7 723.3,238.7 734.1,232.3 744.9,226.4 755.7,220.8 766.5,215.6 777.3,210.8 788.1,206.2 799.0,201.8 809.8,197.7 820.6,193.9 831.4,190.3 842.2,186.8 853.0,183.6 863.8,180.4 874.6,177.5 885.4,174.7 896.2,172.0 907.0,169.4 917.9,167.0 928.7,164.6 939.5,162.4 950.3,160.2 961.1,158.2 971.9,156.2 982.7,154.3 993.5,152.5 1004.3,150.7 1015.1,149.0 1026.0,147.4 1036.8,145.9 1047.6,144.3 1058.4,142.9 1069.2,141.4 1080.0,140.1" fill="none" stroke="#B22222" stroke-width="2.5"/>
+<polyline points="626.0,357.3 636.8,342.6 647.6,329.4 658.4,317.5 669.2,306.7 680.0,296.8 690.9,287.6 701.7,279.3 712.5,271.6 723.3,264.5 734.1,257.8 744.9,251.6 755.7,245.9 766.5,240.5 777.3,235.4 788.1,230.6 799.0,226.2 809.8,222.0 820.6,218.0 831.4,214.3 842.2,210.7 853.0,207.3 863.8,204.1 874.6,201.0 885.4,198.1 896.2,195.3 907.0,192.7 917.9,190.2 928.7,187.7 939.5,185.4 950.3,183.2 961.1,181.0 971.9,179.0 982.7,177.0 993.5,175.1 1004.3,173.3 1015.1,171.6 1026.0,169.9 1036.8,168.3 1047.6,166.6 1058.4,165.2 1069.2,163.7 1080.0,162.3" fill="none" stroke="#2A7B7B" stroke-width="2.5" stroke-dasharray="6,3"/>
+<polyline points="626.0,381.6 636.8,368.7 647.6,357.1 658.4,346.6 669.2,337.1 680.0,328.4 690.9,320.4 701.7,313.0 712.5,306.3 723.3,300.0 734.1,294.2 744.9,288.7 755.7,283.6 766.5,278.9 777.3,274.4 788.1,270.3 799.0,266.4 809.8,262.6 820.6,259.1 831.4,255.9 842.2,252.7 853.0,249.8 863.8,247.0 874.6,244.2 885.4,241.7 896.2,239.3 907.0,236.9 917.9,234.7 928.7,232.5 939.5,230.4 950.3,228.6 961.1,226.6 971.9,224.9 982.7,223.1 993.5,221.4 1004.3,219.8 1015.1,218.3 1026.0,216.8 1036.8,215.4 1047.6,214.0 1058.4,212.6 1069.2,211.4 1080.0,210.2" fill="none" stroke="#1B365D" stroke-width="2.5"/>
+<rect x="751.4" y="289.6" width="318" height="60" fill="#F4F7FA" stroke="#C9D6E4" stroke-width="1" rx="3"/>
+<text x="761.4" y="305.6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" font-weight="bold" fill="#1B365D">Self-Screening Property of Progressive Π/L:</text>
+<text x="761.4" y="321.6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" fill="#1A1E24">• At π = 1.05×: deters tax-driven layoffs (-1.3% net profit)</text>
+<text x="761.4" y="336.6" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" fill="#1A1E24">• At π = 2.50×: firms still adopt (+17.5% profit, +$0.92M tax)</text>
+<rect x="734" y="122" width="338" height="54" fill="#FFFFFF" fill-opacity="0.93" stroke="#E6E9ED" stroke-width="1" rx="3"/>
+<line x1="740" y1="132.0" x2="760" y2="132.0" stroke="#B22222" stroke-width="2.4"/>
+<text x="766" y="135.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">U.S. Status Quo (21% flat, 7.65% FICA, 100% exp.)</text>
+<line x1="740" y1="148.5" x2="760" y2="148.5" stroke="#2A7B7B" stroke-width="2.4" stroke-dasharray="6,3"/>
+<text x="766" y="152.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">Factor-Neutral (21% flat, 3.5% FICA, econ. dep.)</text>
+<line x1="740" y1="165.0" x2="760" y2="165.0" stroke="#1B365D" stroke-width="2.4"/>
+<text x="766" y="168.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">RAND Progressive Π/L + 3.5% FICA</text>
+<line x1="626" y1="118" x2="626" y2="403" stroke="#1A1E24" stroke-width="1.2"/>
+<line x1="36" y1="459" x2="1084" y2="459" stroke="#E6E9ED" stroke-width="1"/>
+<text x="36" y="477" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Notes: Exact FOC implicit retention wedge Σ_RAND(πL) = πL·(τ′(πL) − τ̄(πL)) / (1 − τ′(πL)) derived in Section 4.3; marginal brackets 15% (≤$50k), 21%, 28%, 35%, 42% (&gt;$1.5M).</text>
+<text x="36" y="492" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Panel B models a 100-FTE firm ($80k wage, $10M baseline EBT = $100k/FTE) replacing 50% of tasks. Conglomerate arbitrage shows why line-of-business anti-abuse rules are mandatory.</text>
+</svg>
