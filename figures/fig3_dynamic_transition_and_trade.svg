@@ -1,106 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 505" width="1120" height="505">
-<rect width="1120" height="505" fill="#FFFFFF"/>
-<text x="36" y="34" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="bold" fill="#1A1E24">Figure 3. Dynamic Optimal Transition Path and Open-Economy Competitiveness Constraints</text>
-<text x="36" y="54" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.8" fill="#4E5865">Left: 30-year optimal transition automation tax under borrowing constraints (Beraja-Zorzi calibration). Right: Two-sector Armington trade employment response.</text>
-<line x1="36" y1="66" x2="1084" y2="66" stroke="#E6E9ED" stroke-width="1.5"/>
-<text x="36" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1B365D">A. Optimal Time-Varying Automation Tax τa*(t) vs. Displaced Stock</text>
-<line x1="82" y1="403.0" x2="528" y2="403.0" stroke="#E6E9ED" stroke-width="1"/>
-<text x="73" y="407.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">0%</text>
-<line x1="82" y1="331.8" x2="528" y2="331.8" stroke="#E6E9ED" stroke-width="1"/>
-<text x="73" y="335.8" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">4%</text>
-<line x1="82" y1="260.5" x2="528" y2="260.5" stroke="#E6E9ED" stroke-width="1"/>
-<text x="73" y="264.5" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">8%</text>
-<line x1="82" y1="189.2" x2="528" y2="189.2" stroke="#E6E9ED" stroke-width="1"/>
-<text x="73" y="193.2" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">12%</text>
-<line x1="82" y1="118.0" x2="528" y2="118.0" stroke="#E6E9ED" stroke-width="1"/>
-<text x="73" y="122.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">16%</text>
-<line x1="82.0" y1="118" x2="82.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="82.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">Yr 0</text>
-<line x1="156.3" y1="118" x2="156.3" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="156.3" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">Yr 5</text>
-<line x1="230.7" y1="118" x2="230.7" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="230.7" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">Yr 10</text>
-<line x1="305.0" y1="118" x2="305.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="305.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">Yr 15</text>
-<line x1="379.3" y1="118" x2="379.3" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="379.3" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">Yr 20</text>
-<line x1="453.7" y1="118" x2="453.7" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="453.7" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">Yr 25</text>
-<line x1="528.0" y1="118" x2="528.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="528.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#4E5865">Yr 30</text>
-<text x="305.0" y="440" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#1A1E24">Years Following AI Cost-Decline Shock (t)</text>
-<text x="26" y="260.5" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.8" fill="#1A1E24" transform="rotate(-90 26 260.5)">Tax Rate / Displaced Worker Pool (%)</text>
-<polygon points="82.0,403.0 82.0,403.0 96.9,403.0 111.7,398.4 126.6,352.4 141.5,318.9 156.3,295.1 171.2,279.4 186.1,269.8 200.9,265.1 215.8,264.1 230.7,265.8 245.5,269.4 260.4,274.0 275.3,279.7 290.1,277.2 305.0,403.0 319.9,403.0 334.7,403.0 349.6,403.0 364.5,403.0 379.3,403.0 394.2,403.0 409.1,403.0 423.9,403.0 438.8,403.0 453.7,403.0 468.5,403.0 483.4,403.0 498.3,403.0 513.1,403.0 528.0,403.0 528.0,403.0" fill="#1B365D" fill-opacity="0.14"/>
-<line x1="82" y1="135.8" x2="528" y2="135.8" stroke="#B22222" stroke-width="1.3" stroke-dasharray="4,3"/>
-<text x="524" y="131.8" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#B22222">Permanent 15% tax (PV welfare: -0.037%)</text>
-<polyline points="82.0,403.0 96.9,314.1 111.7,252.7 126.6,212.0 141.5,187.6 156.3,175.2 171.2,171.8 186.1,174.6 200.9,182.3 215.8,192.8 230.7,205.5 245.5,219.0 260.4,233.2 275.3,247.3 290.1,263.9 305.0,286.1 319.9,304.9 334.7,320.5 349.6,333.7 364.5,344.9 379.3,354.2 394.2,362.0 409.1,368.4 423.9,374.0 438.8,378.6 453.7,382.5 468.5,385.9 483.4,388.6 498.3,390.9 513.1,392.8 528.0,394.4" fill="none" stroke="#C67D1B" stroke-width="2.1" stroke-dasharray="6,3"/>
-<polyline points="82.0,403.0 96.9,314.1 111.7,253.7 126.6,224.3 141.5,206.0 156.3,196.4 171.2,193.2 186.1,195.0 200.9,200.3 215.8,208.3 230.7,217.9 245.5,228.8 260.4,240.4 275.3,251.9 290.1,265.7 305.0,260.0 319.9,282.9 334.7,302.2 349.6,318.2 364.5,331.8 379.3,343.1 394.2,352.8 409.1,360.8 423.9,367.6 438.8,373.3 453.7,378.1 468.5,382.0 483.4,385.4 498.3,388.2 513.1,390.5 528.0,392.5" fill="none" stroke="#2A7B7B" stroke-width="2.1"/>
-<polyline points="82.0,403.0 96.9,403.0 111.7,398.4 126.6,352.4 141.5,318.9 156.3,295.1 171.2,279.4 186.1,269.8 200.9,265.1 215.8,264.1 230.7,265.8 245.5,269.4 260.4,274.0 275.3,279.7 290.1,277.2 305.0,403.0 319.9,403.0 334.7,403.0 349.6,403.0 364.5,403.0 379.3,403.0 394.2,403.0 409.1,403.0 423.9,403.0 438.8,403.0 453.7,403.0 468.5,403.0 483.4,403.0 498.3,403.0 513.1,403.0 528.0,403.0" fill="none" stroke="#1B365D" stroke-width="2.8"/>
-<circle cx="215.8" cy="264.1" r="4.5" fill="#1B365D" stroke="#FFFFFF" stroke-width="1.5"/>
-<text x="219.8" y="282.1" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.4" font-weight="bold" fill="#1B365D">Peak τa* = 7.8% (Yr 9) → 0% by Yr 16</text>
-<rect x="272" y="147" width="250" height="58" fill="#FFFFFF" fill-opacity="0.94" stroke="#E6E9ED" stroke-width="1" rx="3"/>
-<line x1="278" y1="158" x2="298" y2="158" stroke="#1B365D" stroke-width="2.3"/>
-<text x="304" y="161.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">Optimal transition tax τa*(t) (+0.023%)</text>
-<line x1="278" y1="175" x2="298" y2="175" stroke="#C67D1B" stroke-width="2.3" stroke-dasharray="6,3"/>
-<text x="304" y="178.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">Displaced stock: Laissez-faire (pk 13.0%)</text>
-<line x1="278" y1="192" x2="298" y2="192" stroke="#2A7B7B" stroke-width="2.3"/>
-<text x="304" y="195.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.2" fill="#1A1E24">Displaced stock: Optimal tax (pk 11.8%)</text>
-<line x1="82" y1="118" x2="82" y2="403" stroke="#1A1E24" stroke-width="1.2"/>
-<line x1="82" y1="403" x2="528" y2="403" stroke="#1A1E24" stroke-width="1.2"/>
-<text x="576" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#1B365D">B. Open-Economy Armington Trade: Unilateral vs. Rebalanced Tax</text>
-<line x1="616" y1="372.5" x2="1080" y2="372.5" stroke="#E6E9ED" stroke-width="1"/>
-<text x="608" y="376.5" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-30%</text>
-<line x1="616" y1="321.6" x2="1080" y2="321.6" stroke="#E6E9ED" stroke-width="1"/>
-<text x="608" y="325.6" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-20%</text>
-<line x1="616" y1="270.7" x2="1080" y2="270.7" stroke="#E6E9ED" stroke-width="1"/>
-<text x="608" y="274.7" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">-10%</text>
-<line x1="616" y1="219.8" x2="1080" y2="219.8" stroke="#1A1E24" stroke-width="1.3"/>
-<text x="608" y="223.8" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+0%</text>
-<line x1="616" y1="168.9" x2="1080" y2="168.9" stroke="#E6E9ED" stroke-width="1"/>
-<text x="608" y="172.9" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+10%</text>
-<line x1="616" y1="118.0" x2="1080" y2="118.0" stroke="#E6E9ED" stroke-width="1"/>
-<text x="608" y="122.0" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">+20%</text>
-<line x1="616.0" y1="118" x2="616.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="616.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">0%</text>
-<line x1="682.3" y1="118" x2="682.3" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="682.3" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">5%</text>
-<line x1="748.6" y1="118" x2="748.6" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="748.6" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">10%</text>
-<line x1="814.9" y1="118" x2="814.9" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="814.9" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">15%</text>
-<line x1="881.1" y1="118" x2="881.1" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="881.1" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">20%</text>
-<line x1="947.4" y1="118" x2="947.4" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="947.4" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">25%</text>
-<line x1="1013.7" y1="118" x2="1013.7" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="1013.7" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">30%</text>
-<line x1="1080.0" y1="118" x2="1080.0" y2="403" stroke="#E6E9ED" stroke-width="0.8"/>
-<text x="1080.0" y="420" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.2" fill="#4E5865">35%</text>
-<text x="848.0" y="440" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#1A1E24">Domestic Automation / AI Tax Rate τa (%) — Foreign Rate = 0%</text>
-<text x="568" y="260.5" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#1A1E24" transform="rotate(-90 568 260.5)">Domestic Employment Change (%)</text>
-<polyline points="616.0,219.8 629.3,216.9 642.5,214.0 655.8,211.1 669.0,208.1 682.3,205.0 695.5,201.9 708.8,198.7 722.1,195.5 735.3,192.2 748.6,188.8 761.8,185.4 775.1,181.9 788.3,178.4 801.6,174.7 814.9,171.1 828.1,167.4 841.4,163.5 854.6,159.7 867.9,155.8 881.1,151.7 894.4,147.7 907.7,144.5 920.9,145.4 934.2,146.3 947.4,147.2 960.7,148.0 973.9,148.9 987.2,149.7 1000.5,150.5 1013.7,151.3 1027.0,152.0 1040.2,152.8 1053.5,153.5 1066.7,154.2 1080.0,154.9" fill="none" stroke="#2A7B7B" stroke-width="2.6"/>
-<polyline points="616.0,219.8 629.3,218.7 642.5,217.5 655.8,216.4 669.0,215.3 682.3,214.2 695.5,213.1 708.8,212.1 722.1,211.0 735.3,210.0 748.6,208.9 761.8,207.9 775.1,206.9 788.3,205.9 801.6,204.9 814.9,204.0 828.1,203.0 841.4,202.0 854.6,201.1 867.9,200.1 881.1,199.2 894.4,198.3 907.7,197.4 920.9,196.5 934.2,195.6 947.4,194.7 960.7,193.8 973.9,192.9 987.2,192.0 1000.5,191.2 1013.7,190.4 1027.0,189.6 1040.2,188.7 1053.5,187.9 1066.7,187.1 1080.0,186.2" fill="none" stroke="#1B365D" stroke-width="2.0" stroke-dasharray="6,3"/>
-<polyline points="616.0,219.8 629.3,218.4 642.5,216.8 655.8,215.1 669.0,213.3 682.3,211.2 695.5,209.1 708.8,206.8 722.1,204.4 735.3,201.8 748.6,199.0 761.8,196.1 775.1,193.0 788.3,189.8 801.6,186.4 814.9,182.8 828.1,179.1 841.4,175.3 854.6,171.2 867.9,167.0 881.1,162.6 894.4,158.0 907.7,155.1 920.9,160.4 934.2,165.7 947.4,170.8 960.7,175.9 973.9,180.8 987.2,185.7 1000.5,190.4 1013.7,195.1 1027.0,199.7 1040.2,204.2 1053.5,208.6 1066.7,213.0 1080.0,217.2" fill="none" stroke="#C67D1B" stroke-width="2.0" stroke-dasharray="3,2"/>
-<polyline points="616.0,219.8 629.3,220.9 642.5,221.9 655.8,222.9 669.0,223.9 682.3,224.9 695.5,225.8 708.8,226.7 722.1,227.5 735.3,228.3 748.6,229.2 761.8,229.9 775.1,230.7 788.3,231.4 801.6,232.1 814.9,232.8 828.1,233.4 841.4,234.1 854.6,234.7 867.9,235.3 881.1,235.9 894.4,236.4 907.7,237.0 920.9,237.5 934.2,238.0 947.4,238.5 960.7,238.9 973.9,239.4 987.2,239.8 1000.5,240.3 1013.7,240.7 1027.0,241.1 1040.2,241.5 1053.5,241.9 1066.7,242.2 1080.0,242.6" fill="none" stroke="#5B6770" stroke-width="2.2"/>
-<polyline points="616.0,219.8 629.3,226.0 642.5,232.2 655.8,238.2 669.0,244.0 682.3,249.7 695.5,255.3 708.8,260.7 722.1,266.0 735.3,271.2 748.6,276.3 761.8,281.3 775.1,286.1 788.3,290.9 801.6,295.5 814.9,300.0 828.1,304.5 841.4,308.8 854.6,313.1 867.9,317.3 881.1,321.4 894.4,325.4 907.7,329.3 920.9,333.2 934.2,336.9 947.4,340.7 960.7,344.3 973.9,347.8 987.2,351.3 1000.5,354.8 1013.7,358.1 1027.0,361.4 1040.2,364.7 1053.5,367.8 1066.7,370.9 1080.0,374.0" fill="none" stroke="#B22222" stroke-width="2.7"/>
-<line x1="814.9" y1="118" x2="814.9" y2="403" stroke="#5B6770" stroke-width="1" stroke-dasharray="2,2"/>
-<circle cx="814.9" cy="300.0" r="4.2" fill="#B22222" stroke="#FFFFFF" stroke-width="1.3"/>
-<text x="821.9" y="294.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#B22222">Tradable: -15.8% (share -24.0%)</text>
-<circle cx="814.9" cy="171.1" r="4.2" fill="#2A7B7B" stroke="#FFFFFF" stroke-width="1.3"/>
-<text x="821.9" y="184.1" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.3" font-weight="bold" fill="#2A7B7B">Rebalanced agg.: +9.6%</text>
-<rect x="621" y="311" width="256" height="84" fill="#FFFFFF" fill-opacity="0.93" stroke="#E6E9ED" stroke-width="1" rx="3"/>
-<line x1="626" y1="321.0" x2="646" y2="321.0" stroke="#2A7B7B" stroke-width="2.3"/>
-<text x="652" y="324.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">Rebalanced (w/ payroll cut): Aggregate</text>
-<line x1="626" y1="336.5" x2="646" y2="336.5" stroke="#1B365D" stroke-width="2.3" stroke-dasharray="6,3"/>
-<text x="652" y="340.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">Unilateral tax: Non-tradables (ηN=0.6)</text>
-<line x1="626" y1="352.0" x2="646" y2="352.0" stroke="#C67D1B" stroke-width="2.3" stroke-dasharray="3,2"/>
-<text x="652" y="355.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">Rebalanced (w/ payroll cut): Tradables</text>
-<line x1="626" y1="367.5" x2="646" y2="367.5" stroke="#5B6770" stroke-width="2.3"/>
-<text x="652" y="371.0" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">Unilateral tax: Aggregate (30/70 mix)</text>
-<line x1="626" y1="383.0" x2="646" y2="383.0" stroke="#B22222" stroke-width="2.3"/>
-<text x="652" y="386.5" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.0" fill="#1A1E24">Unilateral tax: Tradables (ηT=4.0)</text>
-<line x1="616" y1="118" x2="616" y2="403" stroke="#1A1E24" stroke-width="1.2"/>
-<line x1="36" y1="459" x2="1084" y2="459" stroke="#E6E9ED" stroke-width="1"/>
-<text x="36" y="477" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Notes: Panel A solves the 30-year transition problem (β=0.96, reallocation rate λ=16%/yr, borrowing-constraint curvature κ=1.35) via coordinate ascent (Beraja &amp; Zorzi 2025, REStud).</text>
-<text x="36" y="492" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="9.8" fill="#4E5865">Panel B evaluates d ln L_s / d ln(1+τa) = s_{K,s}·(σ - η_s) with σ=1.50, ηT=4.0, ηN=0.6; unilateral taxes cut tradable jobs when ηT &gt; σ, whereas payroll-offset rebalancing preserves competitiveness.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 465" width="1080" height="465">
+<rect width="1080" height="465" fill="#FFFFFF"/>
+<text x="78" y="34" font-family="Georgia, 'Times New Roman', Times, serif" font-size="13" font-weight="bold" fill="#1A1D21">Panel A. Optimal Dynamic Transition Tax vs. Displaced Labor</text>
+<line x1="78" y1="53" x2="98" y2="53" stroke="#1D3557" stroke-width="2.3"/>
+<text x="103" y="56.5" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.5" fill="#1A1D21">Optimal tax <tspan font-style="italic">τ</tspan><tspan baseline-shift="sub" font-size="72%">a</tspan>*(<tspan font-style="italic">t</tspan>) (+0.025% PV)</text>
+<line x1="288" y1="53" x2="308" y2="53" stroke="#932F2F" stroke-width="1.3" stroke-dasharray="4,3"/>
+<text x="313" y="56.5" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.5" fill="#1A1D21">Permanent 15% tax (−0.078% PV)</text>
+<line x1="78" y1="71" x2="98" y2="71" stroke="#9A6721" stroke-width="1.8" stroke-dasharray="5,3"/>
+<text x="103" y="74.5" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.5" fill="#1A1D21">Displaced pool: laissez-faire</text>
+<line x1="288" y1="71" x2="308" y2="71" stroke="#2D6A6A" stroke-width="1.8"/>
+<text x="313" y="74.5" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.5" fill="#1A1D21">Displaced pool: optimal tax</text>
+<line x1="74" y1="372.0" x2="78" y2="372.0" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="70" y="375.5" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">0%</text>
+<line x1="78" y1="302.5" x2="504" y2="302.5" stroke="#E5E7EB" stroke-width="0.65"/>
+<line x1="74" y1="302.5" x2="78" y2="302.5" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="70" y="306.0" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">4%</text>
+<line x1="78" y1="233.0" x2="504" y2="233.0" stroke="#E5E7EB" stroke-width="0.65"/>
+<line x1="74" y1="233.0" x2="78" y2="233.0" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="70" y="236.5" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">8%</text>
+<line x1="78" y1="163.5" x2="504" y2="163.5" stroke="#E5E7EB" stroke-width="0.65"/>
+<line x1="74" y1="163.5" x2="78" y2="163.5" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="70" y="167.0" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">12%</text>
+<line x1="78" y1="94.0" x2="504" y2="94.0" stroke="#E5E7EB" stroke-width="0.65"/>
+<line x1="74" y1="94.0" x2="78" y2="94.0" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="70" y="97.5" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">16%</text>
+<line x1="78.0" y1="372" x2="78.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="78.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">0</text>
+<line x1="149.0" y1="372" x2="149.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="149.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">5</text>
+<line x1="220.0" y1="372" x2="220.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="220.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">10</text>
+<line x1="291.0" y1="372" x2="291.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="291.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">15</text>
+<line x1="362.0" y1="372" x2="362.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="362.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">20</text>
+<line x1="433.0" y1="372" x2="433.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="433.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">25</text>
+<line x1="504.0" y1="372" x2="504.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="504.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">30</text>
+<polygon points="78.0,372.0 78.0,372.0 92.2,365.2 106.4,347.5 120.6,324.4 134.8,300.8 149.0,279.4 163.2,262.0 177.4,249.3 191.6,241.0 205.8,237.0 220.0,236.6 234.2,239.3 248.4,244.3 262.6,250.9 276.8,258.5 291.0,267.1 305.2,275.7 319.4,284.6 333.6,293.1 347.8,301.5 362.0,309.1 376.2,316.4 390.4,323.0 404.6,329.1 418.8,334.5 433.0,339.3 447.2,343.7 461.4,347.5 475.6,351.0 489.8,353.9 504.0,356.5 504.0,372.0" fill="#1D3557" fill-opacity="0.09"/>
+<line x1="78" y1="111.4" x2="504" y2="111.4" stroke="#932F2F" stroke-width="1.2" stroke-dasharray="4,3"/>
+<polyline points="78.0,372.0 92.2,285.3 106.4,225.4 120.6,185.7 134.8,161.9 149.0,149.8 163.2,146.5 177.4,149.3 191.6,156.7 205.8,167.0 220.0,179.3 234.2,192.5 248.4,206.4 262.6,220.1 276.8,233.7 291.0,246.6 305.2,258.7 319.4,270.2 333.6,280.8 347.8,290.5 362.0,299.4 376.2,307.5 390.4,314.8 404.6,321.4 418.8,327.3 433.0,332.6 447.2,337.2 461.4,341.4 475.6,345.2 489.8,348.5 504.0,351.5" fill="none" stroke="#9A6721" stroke-width="1.8" stroke-dasharray="5,3"/>
+<polyline points="78.0,372.0 92.2,287.0 106.4,231.1 120.6,196.3 134.8,176.5 149.0,167.1 163.2,165.1 177.4,168.0 191.6,174.3 205.8,182.8 220.0,192.5 234.2,203.1 248.4,214.1 262.6,225.2 276.8,236.0 291.0,246.6 305.2,256.6 319.4,266.4 333.6,275.4 347.8,284.1 362.0,292.1 376.2,299.5 390.4,306.7 404.6,313.1 418.8,319.0 433.0,324.4 447.2,329.3 461.4,333.8 475.6,337.9 489.8,341.8 504.0,345.1" fill="none" stroke="#2D6A6A" stroke-width="1.8"/>
+<polyline points="78.0,372.0 92.2,365.2 106.4,347.5 120.6,324.4 134.8,300.8 149.0,279.4 163.2,262.0 177.4,249.3 191.6,241.0 205.8,237.0 220.0,236.6 234.2,239.3 248.4,244.3 262.6,250.9 276.8,258.5 291.0,267.1 305.2,275.7 319.4,284.6 333.6,293.1 347.8,301.5 362.0,309.1 376.2,316.4 390.4,323.0 404.6,329.1 418.8,334.5 433.0,339.3 447.2,343.7 461.4,347.5 475.6,351.0 489.8,353.9 504.0,356.5" fill="none" stroke="#1D3557" stroke-width="2.4"/>
+<circle cx="220.0" cy="236.6" r="3.6" fill="#1D3557" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="224.0" y1="232.6" x2="305.2" y2="175.7" stroke="#1D3557" stroke-width="0.8"/>
+<text x="309.5" y="179.1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.3" fill="#1D3557">Peak <tspan font-style="italic">τ</tspan><tspan baseline-shift="sub" font-size="72%">a</tspan>* = 7.8% (<tspan font-style="italic">t</tspan> = 10)</text>
+<text x="309.5" y="198.2" font-family="Georgia, 'Times New Roman', Times, serif" font-size="8.7" font-style="italic" fill="#4B5563">decays to 0.9% by yr 30</text>
+<text x="201.2" y="137.4" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.0" fill="#9A6721">Peak displaced: 13.0% → 11.9%</text>
+<line x1="166.2" y1="145.5" x2="198.2" y2="134.4" stroke="#9A6721" stroke-width="0.75"/>
+<line x1="78" y1="94" x2="78" y2="372" stroke="#1A1D21" stroke-width="1.0"/>
+<line x1="78" y1="372" x2="504" y2="372" stroke="#1A1D21" stroke-width="1.0"/>
+<text x="291.0" y="410" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.6" fill="#1A1D21">Years After AI Cost Shock (<tspan font-style="italic">t</tspan>)</text>
+<text x="24" y="233.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.6" fill="#1A1D21" transform="rotate(-90 24 233.0)">Tax Rate / Displaced Share (%)</text>
+<text x="556" y="34" font-family="Georgia, 'Times New Roman', Times, serif" font-size="13" font-weight="bold" fill="#1A1D21">Panel B. Open-Economy Employment: Unilateral vs. Rebalanced</text>
+<text x="556" y="54" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.5" font-style="italic" fill="#4B5563">Two-sector Armington model (foreign automation tax = 0%; σ = 1.5, η<tspan baseline-shift="sub" font-size="72%">T</tspan> = 4.0, η<tspan baseline-shift="sub" font-size="72%">N</tspan> = 0.6)</text>
+<line x1="592" y1="350.6" x2="937" y2="350.6" stroke="#E5E7EB" stroke-width="0.65"/>
+<line x1="588" y1="350.6" x2="592" y2="350.6" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="584" y="354.1" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">−30%</text>
+<line x1="592" y1="297.2" x2="937" y2="297.2" stroke="#E5E7EB" stroke-width="0.65"/>
+<line x1="588" y1="297.2" x2="592" y2="297.2" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="584" y="300.7" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">−20%</text>
+<line x1="592" y1="243.7" x2="937" y2="243.7" stroke="#E5E7EB" stroke-width="0.65"/>
+<line x1="588" y1="243.7" x2="592" y2="243.7" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="584" y="247.2" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">−10%</text>
+<line x1="588" y1="190.2" x2="592" y2="190.2" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="584" y="193.7" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">0%</text>
+<line x1="592" y1="136.8" x2="937" y2="136.8" stroke="#E5E7EB" stroke-width="0.65"/>
+<line x1="588" y1="136.8" x2="592" y2="136.8" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="584" y="140.3" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">+10%</text>
+<line x1="592" y1="190.2" x2="937" y2="190.2" stroke="#1A1D21" stroke-width="0.9"/>
+<line x1="592.0" y1="372" x2="592.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="592.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">0%</text>
+<line x1="641.3" y1="372" x2="641.3" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="641.3" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">5%</text>
+<line x1="690.6" y1="372" x2="690.6" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="690.6" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">10%</text>
+<line x1="739.9" y1="372" x2="739.9" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="739.9" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">15%</text>
+<line x1="789.1" y1="372" x2="789.1" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="789.1" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">20%</text>
+<line x1="838.4" y1="372" x2="838.4" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="838.4" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">25%</text>
+<line x1="887.7" y1="372" x2="887.7" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="887.7" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">30%</text>
+<line x1="937.0" y1="372" x2="937.0" y2="376" stroke="#1A1D21" stroke-width="0.9"/>
+<text x="937.0" y="389" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.2" fill="#1A1D21">35%</text>
+<line x1="739.9" y1="94" x2="739.9" y2="372" stroke="#D1D5DB" stroke-width="0.9" stroke-dasharray="3,3"/>
+<polyline points="592.0,190.2 601.9,187.2 611.7,184.2 621.6,181.1 631.4,177.9 641.3,174.7 651.1,171.4 661.0,168.0 670.9,164.7 680.7,161.2 690.6,157.7 700.4,154.1 710.3,150.5 720.1,146.7 730.0,142.9 739.9,139.1 749.7,135.2 759.6,131.2 769.4,127.1 779.3,123.0 789.1,118.8 799.0,114.5 808.9,111.1 818.7,112.1 828.6,113.0 838.4,113.9 848.3,114.8 858.1,115.8 868.0,116.6 877.9,117.5 887.7,118.3 897.6,119.1 907.4,119.8 917.3,120.6 927.1,121.3 937.0,122.1" fill="none" stroke="#2D6A6A" stroke-width="2.3"/>
+<text x="944.0" y="125.1" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.1" fill="#2D6A6A">Rebalanced: Aggregate</text>
+<polyline points="592.0,190.2 601.9,189.1 611.7,187.9 621.6,186.7 631.4,185.5 641.3,184.4 651.1,183.2 661.0,182.2 670.9,181.0 680.7,179.9 690.6,178.8 700.4,177.8 710.3,176.7 720.1,175.7 730.0,174.6 739.9,173.6 749.7,172.6 759.6,171.6 769.4,170.6 779.3,169.6 789.1,168.6 799.0,167.7 808.9,166.7 818.7,165.7 828.6,164.8 838.4,163.9 848.3,162.9 858.1,162.0 868.0,161.1 877.9,160.2 887.7,159.3 897.6,158.5 907.4,157.6 917.3,156.7 927.1,155.9 937.0,155.0" fill="none" stroke="#1D3557" stroke-width="1.7" stroke-dasharray="5,3"/>
+<text x="944.0" y="157.0" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.1" fill="#1D3557">Unilateral: Non-tradables</text>
+<polyline points="592.0,190.2 601.9,188.7 611.7,187.1 621.6,185.3 631.4,183.4 641.3,181.2 651.1,179.0 661.0,176.6 670.9,174.0 680.7,171.3 690.6,168.4 700.4,165.3 710.3,162.1 720.1,158.7 730.0,155.2 739.9,151.4 749.7,147.5 759.6,143.5 769.4,139.2 779.3,134.8 789.1,130.1 799.0,125.3 808.9,122.3 818.7,127.9 828.6,133.4 838.4,138.8 848.3,144.1 858.1,149.3 868.0,154.4 877.9,159.4 887.7,164.3 897.6,169.1 907.4,173.9 917.3,178.5 927.1,183.1 937.0,187.6" fill="none" stroke="#9A6721" stroke-width="1.7" stroke-dasharray="2,2"/>
+<text x="944.0" y="190.6" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.1" fill="#9A6721">Rebalanced: Tradables</text>
+<polyline points="592.0,190.2 601.9,191.4 611.7,192.5 621.6,193.5 631.4,194.6 641.3,195.6 651.1,196.5 661.0,197.4 670.9,198.4 680.7,199.2 690.6,200.1 700.4,200.9 710.3,201.7 720.1,202.5 730.0,203.2 739.9,203.9 749.7,204.6 759.6,205.3 769.4,205.9 779.3,206.5 789.1,207.1 799.0,207.7 808.9,208.3 818.7,208.8 828.6,209.3 838.4,209.9 848.3,210.3 858.1,210.8 868.0,211.3 877.9,211.8 887.7,212.2 897.6,212.6 907.4,213.0 917.3,213.4 927.1,213.8 937.0,214.2" fill="none" stroke="#6B7280" stroke-width="1.9"/>
+<text x="944.0" y="219.2" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.1" fill="#6B7280">Unilateral: Aggregate</text>
+<polyline points="592.0,190.2 601.9,196.8 611.7,203.3 621.6,209.5 631.4,215.7 641.3,221.7 651.1,227.5 661.0,233.2 670.9,238.8 680.7,244.3 690.6,249.6 700.4,254.8 710.3,259.9 720.1,264.9 730.0,269.8 739.9,274.5 749.7,279.2 759.6,283.8 769.4,288.3 779.3,292.7 789.1,297.0 799.0,301.2 808.9,305.3 818.7,309.3 828.6,313.3 838.4,317.2 848.3,321.0 858.1,324.7 868.0,328.4 877.9,332.0 887.7,335.5 897.6,339.0 907.4,342.4 917.3,345.8 927.1,349.0 937.0,352.3" fill="none" stroke="#932F2F" stroke-width="2.4"/>
+<text x="944.0" y="355.3" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.1" fill="#932F2F">Unilateral: Tradables</text>
+<circle cx="739.9" cy="139.1" r="3.4" fill="#2D6A6A" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="734.9" y="130.1" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.0" fill="#2D6A6A">+9.6%</text>
+<circle cx="739.9" cy="274.5" r="3.4" fill="#932F2F" stroke="#FFFFFF" stroke-width="1.1"/>
+<text x="733.9" y="289.5" text-anchor="end" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.0" fill="#932F2F">−15.8%</text>
+<line x1="592" y1="94" x2="592" y2="372" stroke="#1A1D21" stroke-width="1.0"/>
+<line x1="592" y1="372" x2="937" y2="372" stroke="#1A1D21" stroke-width="1.0"/>
+<text x="764.5" y="410" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.6" fill="#1A1D21">Domestic Automation Tax Rate <tspan font-style="italic">τ</tspan><tspan baseline-shift="sub" font-size="72%">a</tspan> (%)</text>
+<text x="540" y="233.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="10.6" fill="#1A1D21" transform="rotate(-90 540 233.0)">Domestic Employment Change (%)</text>
+<line x1="42" y1="427" x2="1038" y2="427" stroke="#D1D5DB" stroke-width="0.7"/>
+<text x="42" y="442" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.3" fill="#4B5563">Notes: Panel A solves the 30-year transition problem (<tspan font-style="italic">β</tspan> = 0.96, reallocation rate <tspan font-style="italic">λ</tspan> = 16%/yr, borrowing-constraint curvature <tspan font-style="italic">κ</tspan> = 1.35) over smooth Gamma-kernel schedules (Beraja &amp; Zorzi, 2025).</text>
+<text x="42" y="455" font-family="Georgia, 'Times New Roman', Times, serif" font-size="9.3" fill="#4B5563">Panel B evaluates <tspan font-style="italic">d</tspan> ln <tspan font-style="italic">L</tspan><tspan baseline-shift="sub" font-size="72%">s</tspan>/<tspan font-style="italic">d</tspan> ln(1+<tspan font-style="italic">τ</tspan><tspan baseline-shift="sub" font-size="72%">a</tspan>) = <tspan font-style="italic">s</tspan><tspan baseline-shift="sub" font-size="72%">K,s</tspan>(<tspan font-style="italic">σ</tspan> − <tspan font-style="italic">η</tspan><tspan baseline-shift="sub" font-size="72%">s</tspan>); rebalanced curves recycle revenues into employer payroll-tax cuts.</text>
 </svg>

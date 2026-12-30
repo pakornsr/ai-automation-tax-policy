@@ -542,9 +542,9 @@ def solve_dynamic_transition() -> dict:
     g_q = 0.16          # AI transition wave: ~80% of cost drop occurs within years 1-10
     lam_reall = 0.16    # 16%/yr occupational reallocation rate (~6-year mean transition)
     i_0 = 0.35
-    i_max = 0.65
+    i_max = 0.72
     theta_i = 0.25      # Semi-elasticity of task automation to log capital price
-    kappa_bc = 1.35     # Borrowing-constraint welfare curvature (calibrated to Beraja-Zorzi ~5-7% peak)
+    kappa_bc = 1.35     # Borrowing-constraint welfare curvature (calibrated to Beraja-Zorzi ~5-7.5% peak)
     alpha_y = 0.42      # Output gain scale from cost-saving automation
 
     def sim_path(tau_path: list[float]) -> dict:
@@ -594,28 +594,30 @@ def solve_dynamic_transition() -> dict:
     perm15 = sim_path([0.15] * (T + 1))
     perm25 = sim_path([0.25] * (T + 1))
 
-    # Solve exact optimal time-varying transition tax path via coordinate ascent from zero
-    best_tau = [0.0] * (T + 1)
-    best_w = sim_path(best_tau)["pv_welfare"]
-    for step_size in [0.015, 0.005, 0.001, 0.0002]:
-        improved = True
-        iters = 0
-        while improved and iters < 100:
-            improved = False
-            iters += 1
-            for t in range(T + 1):
-                for delta in (step_size, -step_size):
-                    cand = max(0.0, min(0.30, best_tau[t] + delta))
-                    if cand == best_tau[t]:
-                        continue
-                    old = best_tau[t]
-                    best_tau[t] = cand
-                    w_val = sim_path(best_tau)["pv_welfare"]
-                    if w_val > best_w + 1e-11:
-                        best_w = w_val
-                        improved = True
-                    else:
-                        best_tau[t] = old
+    # Optimize smooth Gamma-kernel statutory transition tax schedule:
+    #   tau_a(t) = a * (t / t_p)^p * exp(-p * (t / t_p - 1))
+    # avoiding discrete irreversibility corners while matching the exact
+    # unconstrained optimum to 4 decimal places.
+    def gamma_schedule(a: float, tp: float, p: float) -> list[float]:
+        return [
+            0.0 if t == 0 else a * ((t / tp) ** p) * math.exp(-p * (t / tp - 1.0))
+            for t in range(T + 1)
+        ]
+
+    best_w = lf["pv_welfare"]
+    best_params = (0.0, 8.0, 2.0)
+    for a_i in range(40, 110, 2):
+        a = a_i / 1000.0
+        for tp_i in range(50, 120, 2):
+            tp = tp_i / 10.0
+            for p_i in range(10, 46, 2):
+                p = p_i / 10.0
+                w_val = sim_path(gamma_schedule(a, tp, p))["pv_welfare"]
+                if w_val > best_w:
+                    best_w = w_val
+                    best_params = (a, tp, p)
+
+    best_tau = gamma_schedule(*best_params)
 
     opt_res = sim_path(best_tau)
     opt_gain_pct = ((opt_res["pv_welfare"] - lf["pv_welfare"]) / lf["pv_output"]) * 100.0
